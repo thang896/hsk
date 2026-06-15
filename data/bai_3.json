@@ -1,0 +1,285 @@
+{
+    "lesson": {
+        "id": 3,
+        "title_vi": "Bài 3: Ngày mai gặp lại",
+        "title_cn": "第三课：明天见",
+        "sections": [
+            {
+                "section_name": "Ngữ âm (Pinyin)",
+                "initials": [
+                    {
+                        "group": "Âm mặt lưỡi",
+                        "letters": [
+                            "j",
+                            "q",
+                            "x"
+                        ]
+                    }
+                ],
+                "finals": {
+                    "i_group": [
+                        "ia",
+                        "ie",
+                        "iao",
+                        "iu (iou)",
+                        "ian",
+                        "in",
+                        "iang",
+                        "ing",
+                        "iong"
+                    ],
+                    "u_umlaut_group": [
+                        "ü",
+                        "üe",
+                        "üan",
+                        "ün"
+                    ]
+                },
+                "pronunciation_rules": [
+                    {
+                        "rule_name": "Quy tắc kết hợp với j, q, x",
+                        "description": "Khi ü kết hợp với j, q, x thì ta bỏ dấu hai chấm trên đầu chữ ü nhưng giữ nguyên cách đọc.",
+                        "examples": [
+                            "ju",
+                            "jue",
+                            "juan",
+                            "jun",
+                            "qu",
+                            "que",
+                            "quan",
+                            "qun",
+                            "xu",
+                            "xue",
+                            "xuan",
+                            "xun"
+                        ]
+                    },
+                    {
+                        "rule_name": "Quy tắc viết i/y",
+                        "description": "Khi đầu âm tiết là 'i' thì viết thành 'y'.",
+                        "examples": [
+                            "ia → ya",
+                            "ie → ye",
+                            "ian → yan",
+                            "iong → yong"
+                        ]
+                    },
+                    {
+                        "rule_name": "Quy tắc viết ü/yu",
+                        "description": "Khi đầu âm tiết là ü thì viết thêm y ở trước âm tiết ü, nhưng chúng ta bỏ dấu hai chấm trên đầu đi.",
+                        "examples": [
+                            "üe → yue",
+                            "üan → yuan",
+                            "ün → yun"
+                        ]
+                    },
+                    {
+                        "rule_name": "Quy tắc vận mẫu iou",
+                        "description": "Đối với vận mẫu 'iou': khi trước 'iou' có thanh mẫu thì phải viết thành 'iu'.",
+                        "examples": [
+                            "d + iou → diu",
+                            "l + iou → liu"
+                        ]
+                    },
+                    {
+                        "rule_name": "Biến điệu của chữ 不 (bù)",
+                        "rules": [
+                            "'不' khi đứng một mình hoặc đứng cuối câu thì giữ nguyên là thanh 4.",
+                            "'不' đứng trước thanh 4 thì sẽ biến điệu thành thanh 2.",
+                            "'不' đứng trong câu nghi vấn chính phản hoặc đứng giữa động từ và bổ ngữ kết quả thì sẽ biến điệu thành thanh nhẹ."
+                        ],
+                        "examples": [
+                            "行不行",
+                            "好不好",
+                            "看不清",
+                            "打不开"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Từ vựng (Vocabulary)",
+                "vocabulary_list": [
+                    {
+                        "word": "中国",
+                        "pinyin": "Zhōngguó",
+                        "meaning": "Trung Quốc"
+                    },
+                    {
+                        "word": "越南",
+                        "pinyin": "Yuènán",
+                        "meaning": "Việt Nam"
+                    },
+                    {
+                        "word": "爷爷",
+                        "pinyin": "yéye",
+                        "meaning": "Ông nội"
+                    },
+                    {
+                        "word": "奶奶",
+                        "pinyin": "nǎinai",
+                        "meaning": "Bà nội"
+                    },
+                    {
+                        "word": "爸爸",
+                        "pinyin": "bàba",
+                        "meaning": "Ba/Bố"
+                    },
+                    {
+                        "word": "妈妈",
+                        "pinyin": "māma",
+                        "meaning": "Mẹ"
+                    },
+                    {
+                        "word": "哥哥",
+                        "pinyin": "gēge",
+                        "meaning": "Anh trai"
+                    },
+                    {
+                        "word": "姐姐",
+                        "pinyin": "jiějie",
+                        "meaning": "Chị gái"
+                    },
+                    {
+                        "word": "弟弟",
+                        "pinyin": "dìdi",
+                        "meaning": "Em trai"
+                    },
+                    {
+                        "word": "妹妹",
+                        "pinyin": "mèimei",
+                        "meaning": "Em gái"
+                    },
+                    {
+                        "word": "他",
+                        "pinyin": "tā",
+                        "meaning": "Anh ấy"
+                    },
+                    {
+                        "word": "她",
+                        "pinyin": "tā",
+                        "meaning": "Cô ấy"
+                    },
+                    {
+                        "word": "它",
+                        "pinyin": "tā",
+                        "meaning": "Nó"
+                    },
+                    {
+                        "word": "他们",
+                        "pinyin": "tāmen",
+                        "meaning": "Bọn họ"
+                    },
+                    {
+                        "word": "我们",
+                        "pinyin": "wǒmen",
+                        "meaning": "Chúng tôi"
+                    },
+                    {
+                        "word": "你们",
+                        "pinyin": "nǐmen",
+                        "meaning": "Các bạn"
+                    },
+                    {
+                        "word": "她们",
+                        "pinyin": "tāmen",
+                        "meaning": "Bọn họ (nữ)"
+                    },
+                    {
+                        "word": "男",
+                        "pinyin": "nán",
+                        "meaning": "Nam"
+                    },
+                    {
+                        "word": "女",
+                        "pinyin": "nǚ",
+                        "meaning": "Nữ"
+                    },
+                    {
+                        "word": "白",
+                        "pinyin": "bái",
+                        "meaning": "Trắng"
+                    },
+                    {
+                        "word": "忙",
+                        "pinyin": "máng",
+                        "meaning": "Bận"
+                    },
+                    {
+                        "word": "难",
+                        "pinyin": "nán",
+                        "meaning": "Khó"
+                    },
+                    {
+                        "word": "大",
+                        "pinyin": "dà",
+                        "meaning": "Lớn, to"
+                    }
+                ]
+            },
+            {
+                "section_name": "Ngữ pháp (Grammar)",
+                "grammar_points": [
+                    {
+                        "pattern": "太 + Tính từ + 了",
+                        "meaning": "Quá... (Biểu thị mức độ cao, cảm thán)",
+                        "examples": [
+                            "太好了 (tài hǎo le - Tốt quá rồi)",
+                            "太难了 (tài nán le - Khó quá)",
+                            "太忙了 (tài máng le - Bận quá)"
+                        ]
+                    },
+                    {
+                        "pattern": "不太 + Tính từ",
+                        "meaning": "Không... lắm",
+                        "examples": [
+                            "不太好 (bú tài hǎo - Không tốt lắm)",
+                            "不太大 (bú tài dà - Không to lắm)",
+                            "不太难 (bú tài nán - Không khó lắm)",
+                            "不太忙 (bú tài máng - Không bận lắm)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Hội thoại (Conversation)",
+                "conversation_samples": [
+                    {
+                        "title": "Đoạn 1",
+                        "content": [
+                            "A: 您好! (Xin chào ngài!)",
+                            "B: 你好! (Xin chào!)",
+                            "A: 您好吗? (Ngài có khỏe không?)",
+                            "B: 我很好。你呢? (Tôi rất khỏe. Còn bạn thì sao?)",
+                            "A: 我也很好。 (Tôi cũng rất khỏe.)",
+                            "B: 您姐姐好吗? (Chị gái ngài có khỏe không?)",
+                            "A: 她不太好。你爸妈呢？ (Cô ấy không khỏe lắm. Bố mẹ bạn thì sao?)",
+                            "B: 他们很好。 (Họ rất khỏe.)",
+                            "A: 好。 (Tốt.)",
+                            "B: 您忙吗? (Ngài có bận không?)",
+                            "A: 很忙。 (Rất bận.)",
+                            "B: 汉语难吗? (Tiếng Trung khó không?)",
+                            "A: 汉语不太难。 (Tiếng Trung không quá khó.)"
+                        ]
+                    },
+                    {
+                        "title": "Đoạn 2",
+                        "content": [
+                            "A: 你好！ (Xin chào!)",
+                            "B: 你好！ (Xin chào!)",
+                            "A: 你好吗？ (Bạn có khỏe không?)",
+                            "B: 我很好。你呢？ (Tôi rất khỏe. Còn bạn thì sao?)",
+                            "A: 我也很好。 (Tôi cũng rất khỏe.)",
+                            "B: 你爸妈好吗？ (Bố mẹ bạn có khỏe không?)",
+                            "A: 他们很好。 (Họ rất khỏe.)",
+                            "B: 你忙吗？ (Bạn có bận không?)",
+                            "A: 不太忙。 (Không bận lắm.)",
+                            "B: 汉语难吗？ (Tiếng Trung khó không?)",
+                            "A: 汉语太难了。 (Tiếng Trung khó quá.)"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}

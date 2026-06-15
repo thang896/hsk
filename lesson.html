@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Học - HSK Mastery</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="lesson.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header class="header glass-panel lesson-header">
+            <a href="index.html" class="back-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                Quay lại
+            </a>
+            <div class="lesson-header-title">
+                <h1 id="lesson-title">Đang tải...</h1>
+                <p class="subtitle" id="lesson-desc"></p>
+            </div>
+            <button id="mark-complete-btn" class="btn-outline">Đánh dấu hoàn thành</button>
+        </header>
+
+        <main class="main-content">
+            <div class="tabs">
+                <button class="tab-btn active" data-target="tab-vocab">Từ vựng & Ngữ pháp</button>
+                <button class="tab-btn" data-target="tab-flashcard">Flashcards</button>
+            </div>
+
+            <!-- Tab Từ vựng và Ngữ pháp -->
+            <div id="tab-vocab" class="tab-content active glass-panel">
+                <div class="section-container">
+                    <h2 class="section-title">Từ vựng</h2>
+                    <div id="vocab-list" class="vocab-list">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+
+                <div class="section-container" style="margin-top: 3rem;">
+                    <h2 class="section-title">Ngữ pháp</h2>
+                    <div id="grammar-list" class="grammar-list">
+                        <!-- Rendered by JS -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab Flashcard -->
+            <div id="tab-flashcard" class="tab-content">
+                <div class="flashcard-container" id="flashcard-container">
+                    <!-- Rendered by JS -->
+                    <div class="flashcard">
+                        <div class="flashcard-inner">
+                            <div class="flashcard-front">
+                                <h2 class="flashcard-word" id="fc-word"></h2>
+                            </div>
+                            <div class="flashcard-back">
+                                <p class="flashcard-pinyin" id="fc-pinyin"></p>
+                                <p class="flashcard-meaning" id="fc-meaning"></p>
+                                <p class="flashcard-example" id="fc-example"></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="flashcard-controls">
+                    <button class="control-btn" id="fc-prev">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    </button>
+                    <span id="fc-counter">1 / 1</span>
+                    <button class="control-btn" id="fc-next">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                    </button>
+                </div>
+                <p style="text-align: center; color: var(--text-secondary); margin-top: 1rem; font-size: 0.9rem;">(Click vào thẻ để lật mặt)</p>
+            </div>
+        </main>
+    </div>
+
+    <script src="lesson.js"></script>
+</body>
+</html>

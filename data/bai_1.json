@@ -1,0 +1,311 @@
+{
+    "lesson": {
+        "id": 1,
+        "title_vi": "Bài 1: Ngữ âm",
+        "title_cn": "第一课：语音",
+        "sections": [
+            {
+                "section_name": "Công cụ tra cứu từ điển",
+                "tools": [
+                    {
+                        "name": "Pleco Chinese Dictionary",
+                        "pros": [
+                            "Gõ pinyin ra Hán tự",
+                            "Tra bằng cách vẽ tay",
+                            "Hiển thị loại từ, câu ví dụ",
+                            "Hiển thị chữ phồn thể"
+                        ],
+                        "cons": [
+                            "Không thể tra theo câu",
+                            "Sử dụng Tiếng Anh - Trung, không có Tiếng Việt"
+                        ]
+                    },
+                    {
+                        "name": "Hanzii",
+                        "pros": [
+                            "Sử dụng đa ngôn ngữ: Trung - Việt/Anh/Nhật/Hàn",
+                            "Gõ pinyin ra Hán tự",
+                            "Tra bằng cách vẽ tay",
+                            "Hiển thị loại từ, câu ví dụ",
+                            "Hiển thị chữ phồn thể"
+                        ],
+                        "cons": [
+                            "Đôi khi phiên âm sai dấu"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Cấu tạo Pinyin (Bính âm)",
+                "components": {
+                    "total_initials": 21,
+                    "total_finals": 36,
+                    "total_tones": 4,
+                    "example": "nǐ (你) = n (thanh mẫu) + ǐ (vận mẫu/thanh điệu)"
+                },
+                "initials_groups": [
+                    {
+                        "group": "Âm hai môi",
+                        "letters": [
+                            "b",
+                            "p",
+                            "m"
+                        ]
+                    },
+                    {
+                        "group": "Âm môi răng",
+                        "letters": [
+                            "f"
+                        ]
+                    },
+                    {
+                        "group": "Âm đầu lưỡi",
+                        "letters": [
+                            "d",
+                            "t",
+                            "n",
+                            "l"
+                        ]
+                    },
+                    {
+                        "group": "Âm cuống lưỡi",
+                        "letters": [
+                            "g",
+                            "k",
+                            "h"
+                        ]
+                    }
+                ],
+                "basic_finals": [
+                    "a",
+                    "o",
+                    "e",
+                    "i",
+                    "u",
+                    "ü",
+                    "ai",
+                    "ei",
+                    "ui",
+                    "ao",
+                    "ou"
+                ],
+                "pronunciation_notes": [
+                    "e đọc là 'ơ' khi đi với: le, de, ne, me",
+                    "e đọc là 'ưa' khi đi với các âm khác: te, ge, ke...",
+                    "o đọc là 'ô' khi đi với: bo, po, fo, mo",
+                    "ü đọc là 'uy' (tròn môi): lü, nü",
+                    "i đọc là 'ư' khi đi với: z, zh, c, ch, s, sh, r"
+                ]
+            },
+            {
+                "section_name": "Thanh điệu (Tones)",
+                "main_tones": [
+                    {
+                        "name": "Thanh 1",
+                        "symbol": "ā",
+                        "description": "Cao, bằng"
+                    },
+                    {
+                        "name": "Thanh 2",
+                        "symbol": "á",
+                        "description": "Vừa đến cao (dấu sắc)"
+                    },
+                    {
+                        "name": "Thanh 3",
+                        "symbol": "ǎ",
+                        "description": "Xuống thấp rồi lên (dấu hỏi)"
+                    },
+                    {
+                        "name": "Thanh 4",
+                        "symbol": "à",
+                        "description": "Xuống mạnh, dứt khoát (dấu huyền nặng)"
+                    }
+                ],
+                "neutral_tone": {
+                    "name": "Thanh nhẹ",
+                    "description": "Không có ký hiệu thanh điệu, đọc ngắn và nhẹ",
+                    "examples": [
+                        "māma",
+                        "bàba",
+                        "jiějie",
+                        "dìdi",
+                        "zhuōzi",
+                        "tāde",
+                        "shuōle",
+                        "xiānsheng"
+                    ]
+                },
+                "tone_sandhi": {
+                    "rule": "3 + 3 -> 2 + 3",
+                    "description": "Khi hai âm tiết thanh 3 đi liền nhau, thanh 3 thứ nhất đọc thành thanh 2",
+                    "examples": [
+                        {
+                            "original": "nǐ hǎo",
+                            "reading": "ní hǎo",
+                            "meaning": "xin chào"
+                        },
+                        {
+                            "original": "měi hǎo",
+                            "reading": "méi hǎo",
+                            "meaning": "tươi đẹp"
+                        },
+                        {
+                            "original": "kě yǐ",
+                            "reading": "ké yǐ",
+                            "meaning": "có thể"
+                        },
+                        {
+                            "original": "wǔ bǎi",
+                            "reading": "wú bǎi",
+                            "meaning": "năm trăm"
+                        }
+                    ]
+                }
+            },
+            {
+                "section_name": "Quy tắc viết chữ Hán",
+                "basic_strokes": [
+                    {
+                        "name": "Chấm",
+                        "example": "六"
+                    },
+                    {
+                        "name": "Ngang",
+                        "example": "十"
+                    },
+                    {
+                        "name": "Sổ",
+                        "example": "中"
+                    },
+                    {
+                        "name": "Phẩy",
+                        "example": "八"
+                    },
+                    {
+                        "name": "Mác",
+                        "example": "人"
+                    },
+                    {
+                        "name": "Hất",
+                        "example": "虫"
+                    },
+                    {
+                        "name": "Móc",
+                        "example": "小"
+                    }
+                ],
+                "writing_rules": [
+                    "Ngang trước sổ sau (十)",
+                    "Phẩy trước mác sau (八)",
+                    "Trên trước dưới sau (二, 三)",
+                    "Trái trước phải sau (川)",
+                    "Ngoài trước trong sau (用)",
+                    "Vào trước đóng sau (日)",
+                    "Giữa trước hai bên sau (小)"
+                ]
+            },
+            {
+                "section_name": "Từ vựng (Vocabulary)",
+                "vocabulary_list": [
+                    {
+                        "word": "你",
+                        "pinyin": "nǐ",
+                        "meaning": "Bạn, anh, chị (ngôi thứ 2)",
+                        "components": "Bộ Nhân đứng (người), bộ Mịch (trùm khăn), bộ Tiểu (nhỏ)",
+                        "mnemonic": "Bạn là người trùm khăn lụa chơi với mình từ nhỏ"
+                    },
+                    {
+                        "word": "好",
+                        "pinyin": "hǎo",
+                        "meaning": "Tốt, đẹp, khỏe",
+                        "components": "Bộ Nữ (con gái), bộ Tử (con trai)",
+                        "mnemonic": "Có cả con trai và con gái là trạng thái rất tốt"
+                    },
+                    {
+                        "word": "您",
+                        "pinyin": "nín",
+                        "meaning": "Ngài, ông, bà (xưng hô kính trọng)",
+                        "components": "Chữ 你 (nǐ) ở trên, bộ Tâm (trái tim) ở dưới"
+                    },
+                    {
+                        "word": "你好",
+                        "pinyin": "nǐ hǎo",
+                        "meaning": "Xin chào"
+                    },
+                    {
+                        "word": "吗",
+                        "pinyin": "ma",
+                        "meaning": "Trợ từ nghi vấn: Không? à...?",
+                        "components": "Bộ Khẩu (miệng), bộ Mã (con ngựa)",
+                        "mnemonic": "Muốn hỏi ai thì cưỡi ngựa đến và dùng miệng để hỏi"
+                    },
+                    {
+                        "word": "不",
+                        "pinyin": "bù",
+                        "meaning": "Không (dùng để phủ định)"
+                    },
+                    {
+                        "word": "呢",
+                        "pinyin": "ne",
+                        "meaning": "Còn... thì sao? (trợ từ nghi vấn)"
+                    },
+                    {
+                        "word": "大",
+                        "pinyin": "dà",
+                        "meaning": "To, lớn",
+                        "mnemonic": "Hình người dang tay chân ra biểu thị sự to lớn"
+                    },
+                    {
+                        "word": "女",
+                        "pinyin": "nǚ",
+                        "meaning": "Nữ, phụ nữ",
+                        "mnemonic": "Giống người phụ nữ ngồi quỳ, hai tay khoanh trước ngực"
+                    },
+                    {
+                        "word": "白",
+                        "pinyin": "bái",
+                        "meaning": "Trắng"
+                    },
+                    {
+                        "word": "口",
+                        "pinyin": "kǒu",
+                        "meaning": "Miệng, nhân khẩu"
+                    },
+                    {
+                        "word": "一",
+                        "pinyin": "yī",
+                        "meaning": "Số 1"
+                    },
+                    {
+                        "word": "五",
+                        "pinyin": "wǔ",
+                        "meaning": "Số 5"
+                    },
+                    {
+                        "word": "八",
+                        "pinyin": "bā",
+                        "meaning": "Số 8"
+                    },
+                    {
+                        "word": "马",
+                        "pinyin": "mǎ",
+                        "meaning": "Con ngựa"
+                    }
+                ]
+            },
+            {
+                "section_name": "Ngữ pháp và Hội thoại",
+                "grammar_points": [
+                    "Phủ định: 不 + Động từ/Tính từ (Ví dụ: 不好 - Không tốt, 不大 - Không lớn)",
+                    "Câu hỏi lựa chọn: Đại từ/Danh từ + 呢? (Ví dụ: 你呢? - Còn bạn thì sao?)",
+                    "Trật tự từ: Tính từ + Danh từ (Ví dụ: 白马 - bái mǎ - con ngựa trắng)"
+                ],
+                "conversation_sample": {
+                    "A": "你好吗？ (Bạn có khỏe không?)",
+                    "B": "我好。你呢？ (Tôi khỏe. Còn bạn thì sao?)",
+                    "A": "我不好。 (Tôi không khỏe.)"
+                }
+            }
+        ]
+    }
+}

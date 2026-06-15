@@ -1,0 +1,329 @@
+{
+    "lesson": {
+        "id": 2,
+        "title_vi": "Bài 2: Tiếng Trung không quá khó",
+        "title_cn": "第二课：汉语不太难",
+        "sections": [
+            {
+                "section_name": "Ngữ âm (Pinyin)",
+                "new_finals": [
+                    {
+                        "final": "an",
+                        "reading_note": "ân (tùy vùng/ghép âm, thường là 'an')"
+                    },
+                    {
+                        "final": "en",
+                        "reading_note": "ân"
+                    },
+                    {
+                        "final": "ang",
+                        "reading_note": "ang"
+                    },
+                    {
+                        "final": "eng",
+                        "reading_note": "âng"
+                    },
+                    {
+                        "final": "ong",
+                        "reading_note": "ung"
+                    }
+                ],
+                "pronunciation_rules": [
+                    {
+                        "rule_name": "Thanh nhẹ (Khinh thanh)",
+                        "description": "Khi một âm tiết mất đi âm điệu vốn có của nó thì sẽ phát âm nhẹ và ngắn. Thanh nhẹ không có ký hiệu thanh điệu. Độ cao của thanh nhẹ thay đổi tùy thuộc vào thanh điệu âm tiết đứng trước.",
+                        "examples": [
+                            "māma",
+                            "bàba",
+                            "wūli",
+                            "yéye",
+                            "gēge",
+                            "pútao",
+                            "tāde",
+                            "tāmen",
+                            "hóngde",
+                            "mángma",
+                            "láima",
+                            "báide",
+                            "nǎinai",
+                            "hǎoma",
+                            "bǎole",
+                            "pǎole",
+                            "dìdi",
+                            "mèimei",
+                            "lèima",
+                            "lèile"
+                        ]
+                    },
+                    {
+                        "rule_name": "Biến điệu Nửa thanh 3",
+                        "description": "Nếu sau âm tiết thanh 3 là âm tiết mang thanh 1, thanh 2, thanh 4 thì ta chỉ đọc nửa thanh 3.",
+                        "examples": [
+                            "hěn gāo",
+                            "hěn nán",
+                            "hěn dà",
+                            "hǎo ba",
+                            "nǐ hē",
+                            "nǐ lái",
+                            "mǐfàn",
+                            "hǎo le",
+                            "běn bān",
+                            "běnlái",
+                            "hěn bàng",
+                            "hěn pàng"
+                        ]
+                    },
+                    {
+                        "rule_name": "Quy tắc vận mẫu độc lập i, u, ü",
+                        "description": "Khi đứng một mình trở thành âm tiết độc lập, i -> yi, u -> wu, ü -> yu.",
+                        "notes": [
+                            "i: đầu lưỡi dính răng dưới, nguyên âm dài, không tròn môi.",
+                            "u: gốc lưỡi nâng cao, nguyên âm dài, tròn môi.",
+                            "ü: đầu lưỡi dính răng dưới, hai môi tròn nhô ra trước.",
+                            "Khi ü kết hợp với thanh mẫu j, q, x thì bỏ hai dấu chấm (jun, xue). Khi kết hợp với n, l thì giữ nguyên (lü, nü)."
+                        ],
+                        "examples": [
+                            "yī (一: Số 1)",
+                            "wǔ (五: Số 5)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Từ vựng (Vocabulary)",
+                "vocabulary_list": [
+                    {
+                        "word": "忙",
+                        "pinyin": "máng",
+                        "meaning": "Bận, bận rộn",
+                        "type": "Tính từ",
+                        "components": "Bộ Tâm đứng (忄 - trái tim), chữ Vong (亡 - mất, không còn nữa)",
+                        "mnemonic": "Bận đến mức tâm hồn mất hút luôn."
+                    },
+                    {
+                        "word": "他",
+                        "pinyin": "tā",
+                        "meaning": "Anh ấy, chú ấy, ông ấy (ngôi thứ 3 số ít, nam)",
+                        "type": "Đại từ",
+                        "components": "Bộ Nhân đứng (亻 - người)"
+                    },
+                    {
+                        "word": "她",
+                        "pinyin": "tā",
+                        "meaning": "Cô ấy, chị ấy, bà ấy (ngôi thứ 3 số ít, nữ)",
+                        "type": "Đại từ",
+                        "components": "Bộ Nữ (女 - con gái)"
+                    },
+                    {
+                        "word": "它",
+                        "pinyin": "tā",
+                        "meaning": "Nó (chỉ đồ vật, con vật)",
+                        "type": "Đại từ",
+                        "components": "Bộ Miên (宀 - mái nhà)",
+                        "mnemonic": "Nó là vật, con vật sống dưới mái nhà."
+                    },
+                    {
+                        "word": "们",
+                        "pinyin": "men",
+                        "meaning": "Hậu tố số nhiều (chỉ người hoặc vật được nhân hóa)",
+                        "type": "Trợ từ",
+                        "notes": "你们 (các bạn), 我们 (chúng tôi), 他们 (bọn họ - nhóm có nam), 她们 (bọn họ - nhóm toàn nữ 100%), 它们 (chúng nó - vật). Rất hiếm dùng 您们."
+                    },
+                    {
+                        "word": "很",
+                        "pinyin": "hěn",
+                        "meaning": "Rất, lắm, quá, khá...",
+                        "type": "Phó từ",
+                        "components": "Bộ Xích (彳 - bước chân trái), bộ Cấn (艮 - dừng lại)",
+                        "mnemonic": "Đi một bước rồi dừng lại nghỉ mệt → đạt đến mức độ RẤT rồi, không đi tiếp nữa."
+                    },
+                    {
+                        "word": "男",
+                        "pinyin": "nán",
+                        "meaning": "Con trai, đàn ông",
+                        "type": "Danh từ",
+                        "components": "Bộ Điền (田 - đồng ruộng), bộ Lực (力 - sức lực)",
+                        "mnemonic": "Người có sức lực làm việc trên ruộng đồng là người đàn ông."
+                    },
+                    {
+                        "word": "女",
+                        "pinyin": "nǚ",
+                        "meaning": "Con gái, phụ nữ",
+                        "type": "Danh từ",
+                        "components": "Bộ Nữ (女)"
+                    },
+                    {
+                        "word": "语",
+                        "pinyin": "yǔ",
+                        "meaning": "Lời nói, ngôn ngữ",
+                        "type": "Danh từ",
+                        "components": "Bộ Ngôn (讠- lời nói), số 5 (五), bộ Khẩu (口 - miệng)"
+                    },
+                    {
+                        "word": "汉语",
+                        "pinyin": "Hànyǔ",
+                        "meaning": "Tiếng Trung, Hán ngữ",
+                        "type": "Danh từ",
+                        "notes": "Quy tắc: Tên quốc gia + 语 = Tiếng quốc gia đó (Ví dụ: 中国 - 汉语, 英国 - 英语, 法国 - 法语, 韩国 - 韩语, 越南 - 越南语)"
+                    },
+                    {
+                        "word": "难",
+                        "pinyin": "nán",
+                        "meaning": "Khó, khó khăn",
+                        "type": "Tính từ",
+                        "components": "Bộ Hựu (又 - cái tay), bộ Chuy (隹 - con chim)",
+                        "mnemonic": "Một con chim đang bay, bạn phải dùng tay để bắt nó → rất khó."
+                    },
+                    {
+                        "word": "太",
+                        "pinyin": "tài",
+                        "meaning": "Quá, vô cùng...",
+                        "type": "Phó từ",
+                        "components": "Chữ Đại (大 - to lớn), thêm nét chấm",
+                        "mnemonic": "Người dang rộng tay đến mức chạm đất → quá mức."
+                    },
+                    {
+                        "word": "爸爸",
+                        "pinyin": "bàba",
+                        "meaning": "Ba, bố, tía",
+                        "type": "Danh từ",
+                        "components": "Bộ Phụ (父 - cha), Bộ Tiết (卩/巴)",
+                        "mnemonic": "Người mà đang cõng con của mình chính là ba."
+                    },
+                    {
+                        "word": "妈妈",
+                        "pinyin": "māma",
+                        "meaning": "Mẹ, má",
+                        "type": "Danh từ",
+                        "components": "Bộ Nữ (女 - phụ nữ), Bộ Mã (马 - con ngựa)",
+                        "mnemonic": "Người mẹ gồng gánh trách nhiệm làm việc liên tục chăm sóc cả nhà, giống như con ngựa chạy không ngừng."
+                    },
+                    {
+                        "word": "哥哥",
+                        "pinyin": "gēge",
+                        "meaning": "Anh trai",
+                        "type": "Danh từ"
+                    },
+                    {
+                        "word": "弟弟",
+                        "pinyin": "dìdi",
+                        "meaning": "Em trai",
+                        "type": "Danh từ"
+                    },
+                    {
+                        "word": "姐姐",
+                        "pinyin": "jiějie",
+                        "meaning": "Chị gái",
+                        "type": "Danh từ",
+                        "components": "Bộ Nữ (女), chữ Thả (且 - lớn/hơn nữa)",
+                        "mnemonic": "Cô gái lớn hơn → chị gái."
+                    },
+                    {
+                        "word": "妹妹",
+                        "pinyin": "mèimei",
+                        "meaning": "Em gái",
+                        "type": "Danh từ",
+                        "components": "Bộ Nữ (女), chữ Vị (未 - chưa lớn)",
+                        "mnemonic": "Cô gái chưa lớn → em gái."
+                    },
+                    {
+                        "word": "爷爷",
+                        "pinyin": "yéye",
+                        "meaning": "Ông nội",
+                        "type": "Danh từ",
+                        "components": "Bộ Phụ (父), Bộ Tiết (卩 - cái ấn, con dấu)",
+                        "mnemonic": "Người đàn ông có địa vị lớn hơn ba mà còn có con dấu, chính là ông nội."
+                    },
+                    {
+                        "word": "奶奶",
+                        "pinyin": "nǎinai",
+                        "meaning": "Bà nội",
+                        "type": "Danh từ",
+                        "components": "Bộ Nữ (女), chữ Triệt (乃)"
+                    },
+                    {
+                        "word": "我",
+                        "pinyin": "wǒ",
+                        "meaning": "Tôi, tớ, mình...",
+                        "type": "Đại từ",
+                        "mnemonic": "Ngày xưa 'tôi' là người tự vệ, cầm vũ khí."
+                    },
+                    {
+                        "word": "也",
+                        "pinyin": "yě",
+                        "meaning": "Cũng",
+                        "type": "Phó từ"
+                    }
+                ]
+            },
+            {
+                "section_name": "Ngữ pháp (Grammar)",
+                "grammar_points": [
+                    {
+                        "title": "Câu hỏi với trợ từ nghi vấn 吗 (ma)",
+                        "structure": "Chủ ngữ + Động từ/Tính từ + 吗？",
+                        "description": "Đặt ở cuối câu để biến câu trần thuật thành câu hỏi Yes/No (CÓ - KHÔNG). Tương đương tiếng Việt: ... phải không?, ... à?, ... không?",
+                        "example": "你好吗？ (Bạn khỏe không?)"
+                    },
+                    {
+                        "title": "Câu hỏi chính - phản (正反疑问句)",
+                        "structure": "Động từ + 不 + Động từ？ / Tính từ + 不 + Tính từ？",
+                        "description": "Dùng hình thức khẳng định + phủ định để hỏi 'có hay không'. Giống kiểu tiếng Việt: 'Bạn đi hay không đi?'",
+                        "examples": [
+                            "去不去？ (Đi không đi?)",
+                            "吃不吃？ (Ăn không ăn?)",
+                            "难不难？ (Khó không khó?)",
+                            "忙不忙？ (Bận không bận?)"
+                        ]
+                    },
+                    {
+                        "title": "Phó từ (副词)",
+                        "description": "Thường đứng trước động từ hoặc tính từ để diễn tả mức độ, tần suất... Làm câu rõ và chính xác hơn.",
+                        "patterns": [
+                            "也 + Động từ/Tính từ: Nó cũng rất lớn (它也很大). Bạn cũng vậy (你也是).",
+                            "很 + Tính từ/Động từ: Rất tốt (很好), Rất khó (很难). Làm câu tự nhiên hơn.",
+                            "太 + Tính từ + 了: Diễn tả mức độ rất cao, hơi quá mức bình thường, biểu thị cảm thán. Quá tốt rồi! (太好了), Khó quá! (太难了).",
+                            "不太 + Tính từ: Không quá... Không quá tốt (不太好), Không quá khó (不太难)."
+                        ]
+                    },
+                    {
+                        "title": "Câu hỏi với 呢 (ne)",
+                        "structure": "Danh từ/Đại từ + 呢？",
+                        "description": "Nghĩa là: Còn (ai, cái gì đó) thì sao? Hoặc ... đâu rồi?",
+                        "examples": [
+                            "你呢？ (Còn bạn thì sao?)",
+                            "妈妈呢？ (Còn mẹ thì sao/Mẹ đâu rồi?)"
+                        ]
+                    },
+                    {
+                        "title": "Câu hỏi thăm sức khỏe",
+                        "structure": "Danh từ chỉ người + 好吗？",
+                        "examples": [
+                            "你爸爸好吗？ (Ba em khỏe không?)",
+                            "你爸妈好吗？ (Ba mẹ chị khỏe không?)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Hội thoại (Conversation)",
+                "conversation_samples": [
+                    {
+                        "A": "你忙吗？ (Nǐ máng ma? - Bạn bận không?)",
+                        "B": "很忙。 (Hěn máng. - Rất bận.)"
+                    },
+                    {
+                        "A": "汉语难吗？ (Hànyǔ nán ma? - Tiếng Trung khó không?)",
+                        "B": "不太难。 (Bú tài nán. - Không quá khó.)"
+                    },
+                    {
+                        "A": "你好吗？ (Nǐ hǎo ma? - Bạn khỏe không?)",
+                        "B": "很好！ (Hěn hǎo! - Rất khỏe!)",
+                        "A_2": "你爸妈呢？ (Nǐ bà mā ne? - Ba mẹ bạn thì sao?)",
+                        "B_2": "他们也很好。 (Tāmen yě hěn hǎo. - Họ cũng rất khỏe.)"
+                    }
+                ]
+            }
+        ]
+    }
+}

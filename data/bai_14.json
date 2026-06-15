@@ -1,0 +1,519 @@
+{
+    "lesson": {
+        "id": 14,
+        "title_vi": "Bài 14: Bạn có khỏe không? / Xe đạp của bạn là mới hay cũ?",
+        "title_cn": "第十四课：您身体好吗？ / 你的自行车是新的还是旧的？",
+        "sections": [
+            {
+                "section_name": "Ngữ âm (Luyện đọc)",
+                "practice_words": [
+                    "gōngzuò",
+                    "dòngzuò",
+                    "qìchē",
+                    "qí chē",
+                    "háishi",
+                    "háizi",
+                    "zuìjìn",
+                    "shuìjīn",
+                    "yánsè",
+                    "yǎnsè",
+                    "huòzhě",
+                    "huǒchē",
+                    "zìxíngchē",
+                    "chūzūchē",
+                    "jípǔchē",
+                    "mótuōchē",
+                    "gōngjiāochē",
+                    "gōnggòng qìchē",
+                    "wúguǐ diànchē",
+                    "qīngguǐ diànchē",
+                    "tíngchē chǎng",
+                    "huǒchē zhàn",
+                    "lièchē",
+                    "chēpiào"
+                ]
+            },
+            {
+                "section_name": "Từ vựng (Vocabulary)",
+                "vocabulary_list": [
+                    {
+                        "word": "经理",
+                        "pinyin": "jīnglǐ",
+                        "meaning": "Giám đốc, quản lý",
+                        "type": "Danh từ",
+                        "components": "纟: bộ mịch (tơ, sợi, vải, dệt), 玉: bộ ngọc (đá ngọc, ngọc thạch)",
+                        "examples": [
+                            "总经理 /zǒng jīnglǐ/: tổng giám đốc",
+                            "他是王经理吗？ (Anh ấy là giám đốc Vương phải không?)",
+                            "他不是经理，他是我们的总经理。 (Anh ấy không phải giám đốc, anh ấy là tổng giám đốc của chúng tôi.)"
+                        ]
+                    },
+                    {
+                        "word": "好久",
+                        "pinyin": "hǎojiǔ",
+                        "meaning": "Đã lâu, rất lâu",
+                        "type": "Danh từ (Cụm từ chỉ thời gian)",
+                        "components": "女: bộ nữ (phụ nữ, con gái), 丿: bộ triệt (nét phẩy)",
+                        "examples": [
+                            "好久不见你了，你还好吗？ (Lâu rồi không gặp chị, chị có khoẻ không?)",
+                            "我等你好久了。 (Tôi đợi bạn lâu lắm rồi.)"
+                        ]
+                    },
+                    {
+                        "word": "啊",
+                        "pinyin": "à / ya",
+                        "meaning": "Quá, thật, nhỉ, nhé, đấy, đi, hả, chứ…",
+                        "type": "Thán từ",
+                        "components": "口: bộ khẩu (miệng)",
+                        "notes": "Thường đứng cuối câu dùng để biểu lộ cảm xúc, thái độ và làm câu nói mềm, tự nhiên. Khi các từ đứng trước 啊 có nguyên âm cuối là a/i/e/u/ü thì 啊 đọc thành 呀 (ya).",
+                        "examples": [
+                            "是啊！ (Đúng vậy!)",
+                            "去哪儿呀？ (Đi đâu vậy?)"
+                        ]
+                    },
+                    {
+                        "word": "马马虎虎",
+                        "pinyin": "mǎma hūhū",
+                        "meaning": "Tàm tạm, bình thường, không tốt không xấu",
+                        "type": "Tính từ",
+                        "components": "马: bộ mã (con ngựa), 虍: bộ hổ (con hổ)",
+                        "notes": "Thường hay dùng trong khẩu ngữ để trả lời đánh giá mức độ hoặc thể hiện thái độ không quá quan tâm/không quá tốt.",
+                        "examples": [
+                            "你觉得这本书怎么样？ - 马马虎虎。 (Bạn cảm thấy quyển sách này thế nào? - Tạm được thôi.)",
+                            "我的身体马马虎虎。 (Sức khoẻ của tôi cũng bình thường thôi.)"
+                        ]
+                    },
+                    {
+                        "word": "最近",
+                        "pinyin": "zuìjìn",
+                        "meaning": "Gần đây, dạo gần đây",
+                        "type": "Danh từ (Chỉ thời gian)",
+                        "components": "日: bộ nhật (ngày, mặt trời), 辶: bộ sước (đi, di chuyển)",
+                        "notes": "Phạm vi thời gian không xác định rõ, có thể là vài ngày, vài tuần hoặc lâu hơn. Dùng trong cả văn nói và viết.",
+                        "examples": [
+                            "你最近怎（么）样了？ (Dạo gần đây bạn thế nào rồi?)",
+                            "你最近工作怎么样了？ (Gần đây công việc bạn thế nào rồi?)"
+                        ]
+                    },
+                    {
+                        "word": "刚",
+                        "pinyin": "gāng",
+                        "meaning": "Vừa, mới",
+                        "type": "Phó từ",
+                        "components": "刂: bộ đao đứng (dao, cắt, chém)",
+                        "examples": [
+                            "我刚吃完饭。 (Tôi vừa mới ăn cơm xong.)",
+                            "你刚去买水果吗？ (Bạn vừa mới đi mua trái cây à?)"
+                        ]
+                    },
+                    {
+                        "word": "开学",
+                        "pinyin": "kāixué",
+                        "meaning": "Nhập học, khai giảng",
+                        "type": "Động từ",
+                        "components": "一: bộ nhất (số 1), 子: bộ tử (con cái)",
+                        "examples": [
+                            "我们昨天刚开学。 (Hôm qua chúng con vừa khai giảng.)",
+                            "你们的学校开学了吗？ (Trường của các con khai giảng chưa?)"
+                        ]
+                    },
+                    {
+                        "word": "开",
+                        "pinyin": "kāi",
+                        "meaning": "Bắt đầu; mở; bật (thiết bị); lái, điều khiển",
+                        "type": "Động từ",
+                        "components": "一: bộ nhất (số 1)",
+                        "examples": [
+                            "开门 (mở cửa)",
+                            "开灯 (bật đèn)",
+                            "开车 (lái xe)",
+                            "开会 (bắt đầu/mở cuộc họp)"
+                        ]
+                    },
+                    {
+                        "word": "关",
+                        "pinyin": "guān",
+                        "meaning": "Đóng; tắt / Họ Quan",
+                        "type": "Động từ / Danh từ",
+                        "components": "八: bộ bát (số 8)",
+                        "examples": [
+                            "关门 (đóng cửa)",
+                            "关灯 (tắt đèn)",
+                            "关窗户 (đóng cửa sổ)",
+                            "关电视 (tắt tivi)",
+                            "关先生是消防员。 (Anh Quan là lính cứu hoả.)"
+                        ]
+                    },
+                    {
+                        "word": "有（一）点儿",
+                        "pinyin": "yǒu (yì) diǎnr",
+                        "meaning": "Hơi, một chút",
+                        "type": "Phó từ",
+                        "components": "月: bộ nguyệt (mặt trăng), 一: bộ nhất (số 1), 灬: bộ hoả (lửa, nhiệt)",
+                        "notes": "Dùng để biểu thị mức độ nhẹ, số lượng/mức độ không nhiều, thường dùng để nói về cảm giác, trạng thái (+ Tính từ).",
+                        "examples": [
+                            "汉字有一点儿难。 (Chữ hán hơi khó.)",
+                            "今天我有一点儿累。 (Hôm nay tôi hơi mệt.)"
+                        ]
+                    },
+                    {
+                        "word": "点儿",
+                        "pinyin": "diǎnr",
+                        "meaning": "Ít, tí, chút, một chút",
+                        "type": "Lượng từ",
+                        "components": "灬: bộ hoả (lửa, nhiệt)",
+                        "notes": "Dùng để biểu thị số lượng hoặc mức độ rất nhỏ, thường mang sắc thái khẩu ngữ.",
+                        "examples": [
+                            "喝点儿什么吗？ (Bạn uống chút gì không?)",
+                            "吃点儿什么吧。 (Ăn chút gì đi.)"
+                        ]
+                    },
+                    {
+                        "word": "杯",
+                        "pinyin": "bēi",
+                        "meaning": "Cốc, ly",
+                        "type": "Lượng từ",
+                        "components": "木: bộ mộc (gỗ)",
+                        "examples": [
+                            "一杯咖啡 (một ly cà phê)",
+                            "一杯奶茶 (một ly trà sữa)",
+                            "一杯水 (một ly nước)"
+                        ]
+                    },
+                    {
+                        "word": "咖啡",
+                        "pinyin": "kāfēi",
+                        "meaning": "Cà phê",
+                        "type": "Danh từ",
+                        "components": "口: bộ khẩu (miệng)",
+                        "examples": [
+                            "牛奶咖啡 (cà phê sữa)",
+                            "卡布基诺咖啡 (cà phê cappuccino)",
+                            "纯咖啡 (cà phê đen)",
+                            "速溶咖啡 (cà phê hoà tan)"
+                        ]
+                    },
+                    {
+                        "word": "还是",
+                        "pinyin": "háishì",
+                        "meaning": "Hay là",
+                        "type": "Liên từ",
+                        "components": "辶: bộ sước (đi), 日: bộ nhật (ngày, mặt trời)",
+                        "notes": "Dùng trong câu hỏi lựa chọn (A 还是 B), KHÔNG dùng 吗 ở cuối câu.",
+                        "examples": [
+                            "你要买空心菜还是蕃薯叶？ (Anh muốn mua rau muống hay là rau lang?)",
+                            "你喝茶还是喝咖啡？ (Bạn uống trà hay uống cà phê?)"
+                        ]
+                    },
+                    {
+                        "word": "车",
+                        "pinyin": "chē",
+                        "meaning": "Xe",
+                        "type": "Danh từ",
+                        "components": "车: bộ xa (xe cộ)",
+                        "examples": [
+                            "这是我爸妈的车。 (Đây là xe của ba mẹ tôi.)"
+                        ]
+                    },
+                    {
+                        "word": "辆",
+                        "pinyin": "liàng",
+                        "meaning": "Cái, chiếc (lượng từ cho xe)",
+                        "type": "Lượng từ",
+                        "examples": [
+                            "他有一辆摩托车。 (Anh ấy có một chiếc xe mô tô.)",
+                            "他有几辆车？ (Anh ấy có mấy chiếc xe?)"
+                        ]
+                    },
+                    {
+                        "word": "汽车",
+                        "pinyin": "qìchē",
+                        "meaning": "Xe ô tô, xe hơi",
+                        "type": "Danh từ",
+                        "components": "氵: bộ thuỷ (nước), 车: bộ xa",
+                        "examples": [
+                            "我在洗车，我的汽车很脏。 (Tôi đang rửa xe, xe hơi của tôi rất dơ.)"
+                        ]
+                    },
+                    {
+                        "word": "自行车",
+                        "pinyin": "zìxíngchē",
+                        "meaning": "Xe đạp",
+                        "type": "Danh từ",
+                        "components": "自: bộ tự, 行: bộ hành, 车: bộ xa",
+                        "examples": [
+                            "他们有两辆自行车。 (Bọn họ có hai chiếc xe đạp.)"
+                        ]
+                    },
+                    {
+                        "word": "摩托车",
+                        "pinyin": "mótuōchē",
+                        "meaning": "Xe máy, xe mô tô",
+                        "type": "Danh từ",
+                        "components": "麻: bộ ma, 扌: bộ thủ, 车: bộ xa",
+                        "examples": [
+                            "我女儿有一辆摩托车。 (Con gái tôi có một chiếc xe máy.)"
+                        ]
+                    },
+                    {
+                        "word": "出租车",
+                        "pinyin": "chūzūchē",
+                        "meaning": "Xe taxi",
+                        "type": "Danh từ",
+                        "components": "凵: bộ khảm, 禾: bộ hoà, 车: bộ xa",
+                        "examples": [
+                            "今天我坐出租车上班。 (Hôm nay tôi đi làm bằng taxi.)",
+                            "打车 (bắt xe taxi)"
+                        ]
+                    },
+                    {
+                        "word": "颜色",
+                        "pinyin": "yánsè",
+                        "meaning": "Màu sắc",
+                        "type": "Danh từ",
+                        "examples": [
+                            "这是什么颜色？ (Đây là màu gì?)"
+                        ]
+                    },
+                    {
+                        "word": "蓝",
+                        "pinyin": "lán",
+                        "meaning": "Xanh, xanh lam, xanh da trời",
+                        "type": "Tính từ",
+                        "components": "艹: bộ thảo (cỏ, cây)",
+                        "examples": [
+                            "蓝色 (màu xanh da trời)",
+                            "蓝蓝的天空 (bầu trời xanh xanh)"
+                        ]
+                    },
+                    {
+                        "word": "地方",
+                        "pinyin": "dìfang",
+                        "meaning": "Nơi chốn, chỗ, địa điểm",
+                        "type": "Danh từ",
+                        "components": "土: bộ thổ (đất), 方: bộ phương (phương hướng)",
+                        "examples": [
+                            "这个地方很好。 (Chỗ này rất tốt.)",
+                            "那个地方不大。 (Chỗ đó không lớn.)"
+                        ]
+                    }
+                ],
+                "supplementary_vocabulary": [
+                    {
+                        "word": "累",
+                        "pinyin": "lèi",
+                        "meaning": "mệt"
+                    },
+                    {
+                        "word": "困",
+                        "pinyin": "kùn",
+                        "meaning": "buồn ngủ"
+                    },
+                    {
+                        "word": "热",
+                        "pinyin": "rè",
+                        "meaning": "nóng"
+                    },
+                    {
+                        "word": "冷",
+                        "pinyin": "lěng",
+                        "meaning": "lạnh"
+                    },
+                    {
+                        "word": "饿",
+                        "pinyin": "è",
+                        "meaning": "đói bụng"
+                    },
+                    {
+                        "word": "渴",
+                        "pinyin": "kě",
+                        "meaning": "khát nước"
+                    },
+                    {
+                        "word": "衬衣",
+                        "pinyin": "chènyī",
+                        "meaning": "áo sơ mi"
+                    },
+                    {
+                        "word": "毛衣",
+                        "pinyin": "máoyī",
+                        "meaning": "áo len"
+                    },
+                    {
+                        "word": "黄色",
+                        "pinyin": "huángsè",
+                        "meaning": "màu vàng"
+                    },
+                    {
+                        "word": "灰色",
+                        "pinyin": "huīsè",
+                        "meaning": "màu xám"
+                    },
+                    {
+                        "word": "绿色",
+                        "pinyin": "lǜsè",
+                        "meaning": "màu xanh lá"
+                    },
+                    {
+                        "word": "照相机",
+                        "pinyin": "zhàoxiàngjī",
+                        "meaning": "máy ảnh"
+                    },
+                    {
+                        "word": "送",
+                        "pinyin": "sòng",
+                        "meaning": "tặng"
+                    },
+                    {
+                        "word": "骑",
+                        "pinyin": "qí",
+                        "meaning": "đạp (xe), đi (xe máy)"
+                    },
+                    {
+                        "word": "来",
+                        "pinyin": "lái",
+                        "meaning": "đến"
+                    },
+                    {
+                        "word": "每天",
+                        "pinyin": "měi tiān",
+                        "meaning": "mỗi ngày"
+                    },
+                    {
+                        "word": "好骑",
+                        "pinyin": "hǎo qí",
+                        "meaning": "dễ đi, dễ lái (xe)"
+                    },
+                    {
+                        "word": "好看",
+                        "pinyin": "hǎo kàn",
+                        "meaning": "đẹp, ưa nhìn"
+                    },
+                    {
+                        "word": "看见",
+                        "pinyin": "kànjiàn",
+                        "meaning": "nhìn thấy"
+                    },
+                    {
+                        "word": "忽然",
+                        "pinyin": "hūrán",
+                        "meaning": "đột nhiên"
+                    },
+                    {
+                        "word": "礼物",
+                        "pinyin": "lǐwù",
+                        "meaning": "quà tặng"
+                    },
+                    {
+                        "word": "生日",
+                        "pinyin": "shēngrì",
+                        "meaning": "sinh nhật"
+                    },
+                    {
+                        "word": "送给",
+                        "pinyin": "sòng gěi",
+                        "meaning": "tặng cho (送给 + ai + cái gì)"
+                    }
+                ]
+            },
+            {
+                "section_name": "Ngữ pháp (Grammar & Notes)",
+                "grammar_points": [
+                    {
+                        "title": "Phân biệt 最近 (zuìjìn) và 这几天 (zhè jǐ tiān)",
+                        "description": "- 最近: Nghĩa là gần đây. Phạm vi thời gian không xác định rõ (vài ngày, vài tuần hoặc lâu hơn). Dùng trong cả văn nói và viết. Ví dụ: 我最近很忙。\n- 这几天: Nghĩa là mấy ngày nay. Phạm vi thời gian rất ngắn (thường 2-7 ngày). Chủ yếu dùng trong khẩu ngữ. Ví dụ: 我这几天感冒了。"
+                    },
+                    {
+                        "title": "Câu vị ngữ chủ vị (主谓谓语句)",
+                        "description": "Câu có vị ngữ chủ vị là một cụm chủ-vị (S' + P') làm vị ngữ dùng để nói rõ, miêu tả hoặc giải thích cho chủ ngữ chính (S). Cấu trúc: S + P (S' + P')",
+                        "examples": [
+                            "我(S) + 身体(S') 很好(P') -> 我身体很好。 (Sức khỏe tôi rất tốt)",
+                            "她(S) + 工作(S') 不忙(P') -> 她工作不忙。 (Công việc cô ấy không bận)",
+                            "这辆车(S) + 价格(S') 很高(P') -> 这辆车价格很高。 (Chiếc xe này giá rất cao)"
+                        ]
+                    },
+                    {
+                        "title": "Câu hỏi tỉnh lược với 呢 (ne)",
+                        "description": "Dùng để hỏi 'còn … thì sao?', thường lược bỏ phần đã xuất hiện trong ngữ cảnh.",
+                        "usages": [
+                            "1. Khi đã có câu hỏi/thông tin trước đó: Dùng để hỏi đối tượng khác nhưng giữ nguyên nội dung câu hỏi. Ví dụ: 我是越南人。你呢？ (Tôi là người VN. Còn bạn?)",
+                            "2. Khi không có ngữ cảnh: Câu hỏi “……呢？” thường được hiểu là hỏi vị trí 'ở đâu?'. Ví dụ: 我的书呢？ = 我的书在哪里？ (Sách của tôi đâu rồi?)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Hội thoại (Bài khóa)",
+                "conversation_samples": [
+                    {
+                        "title": "（一）您身体好吗？ (Ngài có khỏe không?)",
+                        "content": [
+                            "关经理: 王老师，好久不见了。 (Thầy Vương, lâu rồi không gặp.)",
+                            "王老师: 啊！关经理，欢迎，欢迎！ (A! Giám đốc Quan, hoan nghênh, hoan nghênh!)",
+                            "关经理: 您身体好吗？ (Sức khỏe thầy tốt chứ?)",
+                            "王老师: 很好。您身体怎么样？ (Rất tốt. Sức khỏe ngài thế nào?)",
+                            "关经理: 马马虎虎。 (Cũng bình thường.)",
+                            "王老师: 最近工作忙不忙？ (Gần đây công việc bận không?)",
+                            "关经理: 不太忙，您呢？ (Không bận lắm, còn thầy?)",
+                            "王老师: 刚开学，有点儿忙。喝点什么？ (Vừa mới khai giảng, hơi bận chút. Uống chút gì nhé?)",
+                            "关经理: 喝杯茶吧! 茶还是咖啡？ (Uống ly trà đi! Trà hay là cà phê?)"
+                        ]
+                    },
+                    {
+                        "title": "（二）你的自行车是新的还是旧的？ (Xe đạp của bạn là mới hay cũ?)",
+                        "content": [
+                            "(Ngữ cảnh: 楼下的自行车很多，下课后，田芳找自行车…… - Dưới lầu rất nhiều xe đạp, sau khi tan học Điền Phương đi tìm xe...)",
+                            "田芳: 我的车呢？ (Xe của tôi đâu rồi?)",
+                            "张东: 你的车是什么颜色的？ (Xe của bạn màu gì?)",
+                            "田芳: 蓝的。 (Màu xanh.)",
+                            "张东: 是新的还是旧的？ (Là xe mới hay xe cũ?)",
+                            "田芳: 新的。 (Xe mới.)",
+                            "张东: 那辆蓝的是不是你的？ (Chiếc màu xanh kia có phải của bạn không?)",
+                            "田芳: 哪辆？ (Chiếc nào?)",
+                            "张东: 那辆。 (Chiếc kia kìa.)",
+                            "田芳: 不是。……啊，我的车在那儿呢。 (Không phải... A, xe của tôi ở đằng kia kìa.)"
+                        ]
+                    }
+                ]
+            },
+            {
+                "section_name": "Luyện tập và Bài tập (Exercises)",
+                "exercises": [
+                    {
+                        "type": "Biến đổi câu (Sử dụng '的')",
+                        "examples": [
+                            "1. 这是一件红毛衣。 -> 这件毛衣是红的。",
+                            "2. 这是王老师的书。 -> 这本书是王老师的。",
+                            "3. 这是一本法文词典。 -> 这本词典是法文的。",
+                            "4. 这是一辆新车。 -> 这辆车是新的。",
+                            "5. 这是田芳的手机。 -> 这个手机是田芳的。",
+                            "6. 这是一个旧照相机。 -> 这个照相机是旧的。"
+                        ]
+                    },
+                    {
+                        "type": "Thêm cụm Chủ-Vị để làm rõ nghĩa",
+                        "prompts": [
+                            "我的汉语不太好。-> (Ví dụ: 我发音不太好。)",
+                            "这辆车很贵。-> ...",
+                            "她很忙。-> ...",
+                            "这本书很好。-> ...",
+                            "我儿子很好。-> ...",
+                            "今天很好。-> ...",
+                            "他的中文很好。-> ...",
+                            "这家店不大。-> ...",
+                            "这个箱子很重。-> ...",
+                            "他最近不太好。-> ..."
+                        ]
+                    },
+                    {
+                        "type": "Bài tập về nhà (Dịch văn bản)",
+                        "passages": [
+                            "（1）教学楼前边的自行车很多。田芳下课后要找自己的自行车。田芳的自行车是新的。张东问她：“你的自行车是什么颜色的？”田芳说：“是蓝的。”张东说：“那辆蓝车是不是你的？”田芳说：“我的自行车是新的，不是旧的，那辆不是我的。”忽然，田芳看见了自己的自行车，她说：“啊，我的自行车在那儿呢。”",
+                            "（2）我也有一辆自行车，但不是蓝的，是黑的。我的车不新，是一辆旧车。它不是我买的，是一个朋友送的。这辆车不好看，但是很轻，很好骑，我每天骑车来学校。"
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
